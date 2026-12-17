@@ -1,0 +1,4 @@
+interface:
+  display_name: "城市文旅快剪"
+  short_description: "沿用《重庆的弧度》的弧形构图与音乐节奏，制作城市文旅短片或修改指定镜头"
+  default_prompt: "用 $city-promo-prompts 为成都制作一部《重庆的弧度》风格的文旅宣传片，交付成片和可按镜号修改的工程。"
